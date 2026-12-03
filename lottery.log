@@ -1,284 +1,291 @@
-2026-12-02 17:10:19 - INFO - ================================================================================
-2026-12-02 17:10:19 - INFO - 开始获取彩票开奖结果...
-2026-12-02 17:10:19 - INFO - ================================================================================
-2026-12-02 17:10:19 - INFO - 
+2026-12-03 19:15:01 - INFO - ================================================================================
+2026-12-03 19:15:01 - INFO - 开始获取彩票开奖结果...
+2026-12-03 19:15:01 - INFO - ================================================================================
+2026-12-03 19:15:01 - INFO - 
 开始获取港彩开奖结果...
-2026-12-02 17:10:19 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
-2026-12-02 17:10:19 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
-2026-12-02 17:10:20 - INFO - 马会官网港彩第126期：9,25,33,38,42,49,11
-2026-12-02 17:10:20 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
-2026-12-02 17:10:20 - INFO - lottery.hk 解析到 126 条 2026 年开奖记录
-2026-12-02 17:10:20 - INFO - hkrc 使用 lottery.hk 日期: 12.01 第126期
-2026-12-02 17:10:20 - INFO - hkrc.txt 与 lottery.hk 开奖日一致，无需改写
-2026-12-02 17:10:20 - INFO - hkyxh.txt 与 lottery.hk 一致，无需改写
-2026-12-02 17:10:20 - INFO - 港彩开奖结果：第126期：38 49 33 42 09 25 特码 11
-2026-12-02 17:10:20 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
-2026-12-02 17:10:20 - INFO - ✅ 已更新港彩下一期开奖时间信息
-2026-12-02 17:10:23 - INFO - ================================================================================
-2026-12-02 17:10:23 - INFO - 
+2026-12-03 19:15:01 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
+2026-12-03 19:15:01 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
+2026-12-03 19:15:01 - INFO - 马会官网港彩第126期：9,25,33,38,42,49,11
+2026-12-03 19:15:01 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
+2026-12-03 19:15:26 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/2026: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x73dba8546350>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
+2026-12-03 19:15:26 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/
+2026-12-03 19:15:51 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x73dba8546210>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
+2026-12-03 19:15:51 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
+2026-12-03 19:15:51 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
+2026-12-03 19:15:51 - INFO - 港彩开奖结果：第126期：38 49 33 42 09 25 特码 11
+2026-12-03 19:15:51 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
+2026-12-03 19:15:51 - INFO - ✅ 已更新港彩下一期开奖时间信息
+2026-12-03 19:15:53 - INFO - ================================================================================
+2026-12-03 19:15:53 - INFO - 
 开始获取新澳开奖结果...
-2026-12-02 17:10:23 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
-2026-12-02 17:10:23 - INFO - 新澳开奖结果：第335期：12 09 05 10 07 46 特码 22
-2026-12-02 17:10:23 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
-2026-12-02 17:10:23 - INFO - ✅ 已更新新澳下一期开奖时间信息
-2026-12-02 17:10:25 - INFO - ================================================================================
-2026-12-02 17:10:25 - INFO - 
+2026-12-03 19:15:53 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
+2026-12-03 19:15:53 - INFO - 新澳开奖结果：第336期：33 25 17 42 07 46 特码 02
+2026-12-03 19:15:53 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
+2026-12-03 19:15:53 - INFO - ✅ 已更新新澳下一期开奖时间信息
+2026-12-03 19:15:55 - INFO - ================================================================================
+2026-12-03 19:15:55 - INFO - 
 开始获取老澳开奖结果...
-2026-12-02 17:10:25 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
-2026-12-02 17:10:25 - INFO - 老澳开奖结果：第335期：42 23 46 29 36 37 特码 25
-2026-12-02 17:10:25 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
-2026-12-02 17:10:25 - INFO - ✅ 已更新老澳下一期开奖时间信息
-2026-12-02 17:10:27 - INFO - ================================================================================
-2026-12-02 17:10:27 - INFO - 
+2026-12-03 19:15:55 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
+2026-12-03 19:15:55 - INFO - 老澳开奖结果：第336期：40 17 49 18 44 02 特码 10
+2026-12-03 19:15:55 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
+2026-12-03 19:15:55 - INFO - ✅ 已更新老澳下一期开奖时间信息
+2026-12-03 19:15:57 - INFO - ================================================================================
+2026-12-03 19:15:57 - INFO - 
 开始获取快乐8开奖结果...
-2026-12-02 17:10:27 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
-2026-12-02 17:10:28 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-2026-12-02 17:10:28 - ERROR - ❌ 获取快乐8数据失败
-2026-12-02 17:10:28 - INFO - hkyxh.txt 与 lottery.hk 一致，无需改写
-2026-12-02 17:10:28 - INFO - hkrc.txt 与 lottery.hk 开奖日一致，无需改写
-2026-12-02 17:10:28 - INFO - 
+2026-12-03 19:15:57 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
+2026-12-03 19:15:57 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-03 19:15:57 - ERROR - ❌ 获取快乐8数据失败
+2026-12-03 19:15:57 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
+2026-12-03 19:15:57 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
+2026-12-03 19:15:57 - INFO - 
 ✅ time.txt 读取成功
-2026-12-02 17:10:28 - INFO - === time.txt 内容 ===
-2026-12-02 17:10:28 - INFO - 港彩第127期：12月02日 21点32分
-新澳第336期：12月02日 21点32分
-老澳第336期：12月02日 22点32分
-2026-12-02 17:10:28 - INFO - === time.txt 内容结束 ===
-
-================= 日志内容结束 =================
-2026-12-02 17:58:07 - INFO - ================================================================================
-2026-12-02 17:58:07 - INFO - 开始获取彩票开奖结果...
-2026-12-02 17:58:07 - INFO - ================================================================================
-2026-12-02 17:58:07 - INFO - 
-开始获取港彩开奖结果...
-2026-12-02 17:58:07 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
-2026-12-02 17:58:08 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
-2026-12-02 17:58:08 - INFO - 马会官网港彩第126期：9,25,33,38,42,49,11
-2026-12-02 17:58:08 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
-2026-12-02 17:58:33 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/2026: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x70026762a350>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
-2026-12-02 17:58:33 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/
-2026-12-02 17:58:58 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x70026762a210>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
-2026-12-02 17:58:58 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
-2026-12-02 17:58:58 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
-2026-12-02 17:58:58 - INFO - 港彩开奖结果：第126期：38 49 33 42 09 25 特码 11
-2026-12-02 17:58:58 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
-2026-12-02 17:58:58 - INFO - ✅ 已更新港彩下一期开奖时间信息
-2026-12-02 17:59:00 - INFO - ================================================================================
-2026-12-02 17:59:00 - INFO - 
-开始获取新澳开奖结果...
-2026-12-02 17:59:00 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
-2026-12-02 17:59:00 - INFO - 新澳开奖结果：第335期：12 09 05 10 07 46 特码 22
-2026-12-02 17:59:00 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
-2026-12-02 17:59:00 - INFO - ✅ 已更新新澳下一期开奖时间信息
-2026-12-02 17:59:03 - INFO - ================================================================================
-2026-12-02 17:59:03 - INFO - 
-开始获取老澳开奖结果...
-2026-12-02 17:59:03 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
-2026-12-02 17:59:03 - INFO - 老澳开奖结果：第335期：42 23 46 29 36 37 特码 25
-2026-12-02 17:59:03 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
-2026-12-02 17:59:03 - INFO - ✅ 已更新老澳下一期开奖时间信息
-2026-12-02 17:59:05 - INFO - ================================================================================
-2026-12-02 17:59:05 - INFO - 
-开始获取快乐8开奖结果...
-2026-12-02 17:59:05 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
-2026-12-02 17:59:06 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-2026-12-02 17:59:06 - ERROR - ❌ 获取快乐8数据失败
-2026-12-02 17:59:06 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
-2026-12-02 17:59:06 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
-2026-12-02 17:59:06 - INFO - 
-✅ time.txt 读取成功
-2026-12-02 17:59:06 - INFO - === time.txt 内容 ===
-2026-12-02 17:59:06 - INFO - 港彩第127期：12月02日 21点32分
-新澳第336期：12月02日 21点32分
-老澳第336期：12月02日 22点32分
-2026-12-02 17:59:06 - INFO - === time.txt 内容结束 ===
-
-================= 日志内容结束 =================
-2026-12-02 19:18:16 - INFO - ================================================================================
-2026-12-02 19:18:16 - INFO - 开始获取彩票开奖结果...
-2026-12-02 19:18:16 - INFO - ================================================================================
-2026-12-02 19:18:16 - INFO - 
-开始获取港彩开奖结果...
-2026-12-02 19:18:16 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
-2026-12-02 19:18:16 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
-2026-12-02 19:18:17 - INFO - 马会官网港彩第126期：9,25,33,38,42,49,11
-2026-12-02 19:18:17 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
-2026-12-02 19:18:17 - INFO - lottery.hk 解析到 126 条 2026 年开奖记录
-2026-12-02 19:18:17 - INFO - hkrc 使用 lottery.hk 日期: 12.01 第126期
-2026-12-02 19:18:17 - INFO - hkrc.txt 与 lottery.hk 开奖日一致，无需改写
-2026-12-02 19:18:17 - INFO - hkyxh.txt 与 lottery.hk 一致，无需改写
-2026-12-02 19:18:17 - INFO - 港彩开奖结果：第126期：38 49 33 42 09 25 特码 11
-2026-12-02 19:18:17 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
-2026-12-02 19:18:17 - INFO - ✅ 已更新港彩下一期开奖时间信息
-2026-12-02 19:18:18 - INFO - ================================================================================
-2026-12-02 19:18:18 - INFO - 
-开始获取新澳开奖结果...
-2026-12-02 19:18:18 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
-2026-12-02 19:18:18 - INFO - 新澳开奖结果：第335期：12 09 05 10 07 46 特码 22
-2026-12-02 19:18:18 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
-2026-12-02 19:18:18 - INFO - ✅ 已更新新澳下一期开奖时间信息
-2026-12-02 19:18:20 - INFO - ================================================================================
-2026-12-02 19:18:20 - INFO - 
-开始获取老澳开奖结果...
-2026-12-02 19:18:20 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
-2026-12-02 19:18:21 - INFO - 老澳开奖结果：第335期：42 23 46 29 36 37 特码 25
-2026-12-02 19:18:21 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
-2026-12-02 19:18:21 - INFO - ✅ 已更新老澳下一期开奖时间信息
-2026-12-02 19:18:23 - INFO - ================================================================================
-2026-12-02 19:18:23 - INFO - 
-开始获取快乐8开奖结果...
-2026-12-02 19:18:23 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
-2026-12-02 19:18:24 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-2026-12-02 19:18:24 - ERROR - ❌ 获取快乐8数据失败
-2026-12-02 19:18:24 - INFO - hkyxh.txt 与 lottery.hk 一致，无需改写
-2026-12-02 19:18:24 - INFO - hkrc.txt 与 lottery.hk 开奖日一致，无需改写
-2026-12-02 19:18:24 - INFO - 
-✅ time.txt 读取成功
-2026-12-02 19:18:24 - INFO - === time.txt 内容 ===
-2026-12-02 19:18:24 - INFO - 港彩第127期：12月02日 21点32分
-新澳第336期：12月02日 21点32分
-老澳第336期：12月02日 22点32分
-2026-12-02 19:18:24 - INFO - === time.txt 内容结束 ===
-
-================= 日志内容结束 =================
-2026-12-02 19:30:31 - INFO - ================================================================================
-2026-12-02 19:30:31 - INFO - 开始获取彩票开奖结果...
-2026-12-02 19:30:31 - INFO - ================================================================================
-2026-12-02 19:30:31 - INFO - 
-开始获取港彩开奖结果...
-2026-12-02 19:30:31 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
-2026-12-02 19:30:31 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
-2026-12-02 19:30:32 - INFO - 马会官网港彩第126期：9,25,33,38,42,49,11
-2026-12-02 19:30:32 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
-2026-12-02 19:30:57 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/2026: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x79673e516350>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
-2026-12-02 19:30:57 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/
-2026-12-02 19:31:22 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x79673e516210>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
-2026-12-02 19:31:22 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
-2026-12-02 19:31:22 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
-2026-12-02 19:31:22 - INFO - 港彩开奖结果：第126期：38 49 33 42 09 25 特码 11
-2026-12-02 19:31:22 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
-2026-12-02 19:31:22 - INFO - ✅ 已更新港彩下一期开奖时间信息
-2026-12-02 19:31:24 - INFO - ================================================================================
-2026-12-02 19:31:24 - INFO - 
-开始获取新澳开奖结果...
-2026-12-02 19:31:24 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
-2026-12-02 19:31:24 - INFO - 新澳开奖结果：第335期：12 09 05 10 07 46 特码 22
-2026-12-02 19:31:24 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
-2026-12-02 19:31:24 - INFO - ✅ 已更新新澳下一期开奖时间信息
-2026-12-02 19:31:27 - INFO - ================================================================================
-2026-12-02 19:31:27 - INFO - 
-开始获取老澳开奖结果...
-2026-12-02 19:31:27 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
-2026-12-02 19:31:27 - INFO - 老澳开奖结果：第335期：42 23 46 29 36 37 特码 25
-2026-12-02 19:31:27 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
-2026-12-02 19:31:27 - INFO - ✅ 已更新老澳下一期开奖时间信息
-2026-12-02 19:31:29 - INFO - ================================================================================
-2026-12-02 19:31:29 - INFO - 
-开始获取快乐8开奖结果...
-2026-12-02 19:31:29 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
-2026-12-02 19:31:30 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-2026-12-02 19:31:30 - ERROR - ❌ 获取快乐8数据失败
-2026-12-02 19:31:30 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
-2026-12-02 19:31:30 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
-2026-12-02 19:31:30 - INFO - 
-✅ time.txt 读取成功
-2026-12-02 19:31:30 - INFO - === time.txt 内容 ===
-2026-12-02 19:31:30 - INFO - 港彩第127期：12月02日 21点32分
-新澳第336期：12月02日 21点32分
-老澳第336期：12月02日 22点32分
-2026-12-02 19:31:30 - INFO - === time.txt 内容结束 ===
-
-================= 日志内容结束 =================
-2026-12-02 20:19:30 - INFO - ================================================================================
-2026-12-02 20:19:30 - INFO - 开始获取彩票开奖结果...
-2026-12-02 20:19:30 - INFO - ================================================================================
-2026-12-02 20:19:30 - INFO - 
-开始获取港彩开奖结果...
-2026-12-02 20:19:30 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
-2026-12-02 20:19:30 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
-2026-12-02 20:19:31 - INFO - 马会官网港彩第126期：9,25,33,38,42,49,11
-2026-12-02 20:19:31 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
-2026-12-02 20:19:31 - INFO - lottery.hk 解析到 126 条 2026 年开奖记录
-2026-12-02 20:19:31 - INFO - hkrc 使用 lottery.hk 日期: 12.01 第126期
-2026-12-02 20:19:31 - INFO - hkrc.txt 与 lottery.hk 开奖日一致，无需改写
-2026-12-02 20:19:31 - INFO - hkyxh.txt 与 lottery.hk 一致，无需改写
-2026-12-02 20:19:31 - INFO - 港彩开奖结果：第126期：38 49 33 42 09 25 特码 11
-2026-12-02 20:19:31 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
-2026-12-02 20:19:31 - INFO - ✅ 已更新港彩下一期开奖时间信息
-2026-12-02 20:19:32 - INFO - ================================================================================
-2026-12-02 20:19:32 - INFO - 
-开始获取新澳开奖结果...
-2026-12-02 20:19:32 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
-2026-12-02 20:19:32 - INFO - 新澳开奖结果：第335期：12 09 05 10 07 46 特码 22
-2026-12-02 20:19:32 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
-2026-12-02 20:19:32 - INFO - ✅ 已更新新澳下一期开奖时间信息
-2026-12-02 20:19:35 - INFO - ================================================================================
-2026-12-02 20:19:35 - INFO - 
-开始获取老澳开奖结果...
-2026-12-02 20:19:35 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
-2026-12-02 20:19:35 - INFO - 老澳开奖结果：第335期：42 23 46 29 36 37 特码 25
-2026-12-02 20:19:35 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
-2026-12-02 20:19:35 - INFO - ✅ 已更新老澳下一期开奖时间信息
-2026-12-02 20:19:38 - INFO - ================================================================================
-2026-12-02 20:19:38 - INFO - 
-开始获取快乐8开奖结果...
-2026-12-02 20:19:38 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
-2026-12-02 20:19:38 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-2026-12-02 20:19:38 - ERROR - ❌ 获取快乐8数据失败
-2026-12-02 20:19:38 - INFO - hkyxh.txt 与 lottery.hk 一致，无需改写
-2026-12-02 20:19:38 - INFO - hkrc.txt 与 lottery.hk 开奖日一致，无需改写
-2026-12-02 20:19:38 - INFO - 
-✅ time.txt 读取成功
-2026-12-02 20:19:38 - INFO - === time.txt 内容 ===
-2026-12-02 20:19:38 - INFO - 港彩第127期：12月02日 21点32分
-新澳第336期：12月02日 21点32分
-老澳第336期：12月02日 22点32分
-2026-12-02 20:19:38 - INFO - === time.txt 内容结束 ===
-
-================= 日志内容结束 =================
-2026-12-03 12:21:34 - INFO - ================================================================================
-2026-12-03 12:21:34 - INFO - 开始获取彩票开奖结果...
-2026-12-03 12:21:34 - INFO - ================================================================================
-2026-12-03 12:21:34 - INFO - 
-开始获取港彩开奖结果...
-2026-12-03 12:21:34 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
-2026-12-03 12:21:35 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
-2026-12-03 12:21:35 - INFO - 马会官网港彩第126期：9,25,33,38,42,49,11
-2026-12-03 12:21:35 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
-2026-12-03 12:21:35 - INFO - lottery.hk 解析到 126 条 2026 年开奖记录
-2026-12-03 12:21:35 - INFO - hkrc 使用 lottery.hk 日期: 12.01 第126期
-2026-12-03 12:21:35 - INFO - hkrc.txt 与 lottery.hk 开奖日一致，无需改写
-2026-12-03 12:21:35 - INFO - hkyxh.txt 与 lottery.hk 一致，无需改写
-2026-12-03 12:21:35 - INFO - 港彩开奖结果：第126期：38 49 33 42 09 25 特码 11
-2026-12-03 12:21:35 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
-2026-12-03 12:21:35 - INFO - ✅ 已更新港彩下一期开奖时间信息
-2026-12-03 12:21:38 - INFO - ================================================================================
-2026-12-03 12:21:38 - INFO - 
-开始获取新澳开奖结果...
-2026-12-03 12:21:38 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
-2026-12-03 12:21:38 - INFO - 新澳开奖结果：第336期：33 25 17 42 07 46 特码 02
-2026-12-03 12:21:38 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
-2026-12-03 12:21:38 - INFO - ✅ 已更新新澳下一期开奖时间信息
-2026-12-03 12:21:40 - INFO - ================================================================================
-2026-12-03 12:21:40 - INFO - 
-开始获取老澳开奖结果...
-2026-12-03 12:21:40 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
-2026-12-03 12:21:41 - INFO - 老澳开奖结果：第336期：40 17 49 18 44 02 特码 10
-2026-12-03 12:21:41 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
-2026-12-03 12:21:41 - INFO - ✅ 已更新老澳下一期开奖时间信息
-2026-12-03 12:21:42 - INFO - ================================================================================
-2026-12-03 12:21:42 - INFO - 
-开始获取快乐8开奖结果...
-2026-12-03 12:21:42 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
-2026-12-03 12:21:43 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-2026-12-03 12:21:43 - ERROR - ❌ 获取快乐8数据失败
-2026-12-03 12:21:43 - INFO - hkyxh.txt 与 lottery.hk 一致，无需改写
-2026-12-03 12:21:43 - INFO - hkrc.txt 与 lottery.hk 开奖日一致，无需改写
-2026-12-03 12:21:43 - INFO - 
-✅ time.txt 读取成功
-2026-12-03 12:21:43 - INFO - === time.txt 内容 ===
-2026-12-03 12:21:43 - INFO - 港彩第127期：12月02日 21点32分
+2026-12-03 19:15:57 - INFO - === time.txt 内容 ===
+2026-12-03 19:15:57 - INFO - 港彩第127期：12月02日 21点32分
 新澳第337期：12月03日 21点32分
 老澳第337期：12月03日 22点32分
-2026-12-03 12:21:43 - INFO - === time.txt 内容结束 ===
+2026-12-03 19:15:57 - INFO - === time.txt 内容结束 ===
+
+================= 日志内容结束 =================
+2026-12-03 21:01:22 - INFO - ================================================================================
+2026-12-03 21:01:22 - INFO - 开始获取彩票开奖结果...
+2026-12-03 21:01:22 - INFO - ================================================================================
+2026-12-03 21:01:22 - INFO - 
+开始获取港彩开奖结果...
+2026-12-03 21:01:22 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
+2026-12-03 21:01:22 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
+2026-12-03 21:01:23 - INFO - 马会官网港彩第126期：9,25,33,38,42,49,11
+2026-12-03 21:01:23 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
+2026-12-03 21:01:48 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/2026: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x7d9b9468a350>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
+2026-12-03 21:01:48 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/
+2026-12-03 21:02:13 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x7d9b9468a210>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
+2026-12-03 21:02:13 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
+2026-12-03 21:02:13 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
+2026-12-03 21:02:13 - INFO - 港彩开奖结果：第126期：38 49 33 42 09 25 特码 11
+2026-12-03 21:02:13 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
+2026-12-03 21:02:13 - INFO - ✅ 已更新港彩下一期开奖时间信息
+2026-12-03 21:02:14 - INFO - ================================================================================
+2026-12-03 21:02:14 - INFO - 
+开始获取新澳开奖结果...
+2026-12-03 21:02:14 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
+2026-12-03 21:02:14 - INFO - 新澳开奖结果：第336期：33 25 17 42 07 46 特码 02
+2026-12-03 21:02:14 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
+2026-12-03 21:02:14 - INFO - ✅ 已更新新澳下一期开奖时间信息
+2026-12-03 21:02:15 - INFO - ================================================================================
+2026-12-03 21:02:15 - INFO - 
+开始获取老澳开奖结果...
+2026-12-03 21:02:15 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
+2026-12-03 21:02:16 - INFO - 老澳开奖结果：第336期：40 17 49 18 44 02 特码 10
+2026-12-03 21:02:16 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
+2026-12-03 21:02:16 - INFO - ✅ 已更新老澳下一期开奖时间信息
+2026-12-03 21:02:17 - INFO - ================================================================================
+2026-12-03 21:02:17 - INFO - 
+开始获取快乐8开奖结果...
+2026-12-03 21:02:17 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
+2026-12-03 21:02:18 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-03 21:02:18 - ERROR - ❌ 获取快乐8数据失败
+2026-12-03 21:02:18 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
+2026-12-03 21:02:18 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
+2026-12-03 21:02:18 - INFO - 
+✅ time.txt 读取成功
+2026-12-03 21:02:18 - INFO - === time.txt 内容 ===
+2026-12-03 21:02:18 - INFO - 港彩第127期：12月02日 21点32分
+新澳第337期：12月03日 21点32分
+老澳第337期：12月03日 22点32分
+2026-12-03 21:02:18 - INFO - === time.txt 内容结束 ===
+
+================= 日志内容结束 =================
+2026-12-03 22:20:59 - INFO - ================================================================================
+2026-12-03 22:20:59 - INFO - 开始获取彩票开奖结果...
+2026-12-03 22:20:59 - INFO - ================================================================================
+2026-12-03 22:20:59 - INFO - 
+开始获取港彩开奖结果...
+2026-12-03 22:20:59 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
+2026-12-03 22:20:59 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
+2026-12-03 22:21:00 - INFO - 马会官网港彩第127期：1,2,3,6,10,17,46
+2026-12-03 22:21:00 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
+2026-12-03 22:21:25 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/2026: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x77eb28c8e350>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
+2026-12-03 22:21:25 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/
+2026-12-03 22:21:50 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x77eb28c8e210>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
+2026-12-03 22:21:50 - INFO - 127期：46雞 → 猪日冲蛇
+2026-12-03 22:21:50 - INFO - ✅ 已保存港彩日冲记录到 hkrc.txt
+2026-12-03 22:21:50 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
+2026-12-03 22:21:50 - INFO - 12.03 → 127期: 46雞 → 龙蛇
+2026-12-03 22:21:50 - INFO - ✅ 已保存港彩月循记录到 hkyxh.txt
+2026-12-03 22:21:50 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
+2026-12-03 22:21:50 - INFO - 港彩开奖结果：第127期：06 01 03 17 02 10 特码 46
+2026-12-03 22:21:50 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
+2026-12-03 22:21:50 - INFO - ✅ 已更新港彩下一期开奖时间信息
+2026-12-03 22:21:52 - INFO - ================================================================================
+2026-12-03 22:21:52 - INFO - 
+开始获取新澳开奖结果...
+2026-12-03 22:21:52 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
+2026-12-03 22:21:52 - INFO - 新澳开奖结果：第337期：48 03 26 33 25 11 特码 02
+2026-12-03 22:21:52 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
+2026-12-03 22:21:52 - INFO - ✅ 已更新新澳下一期开奖时间信息
+2026-12-03 22:21:53 - INFO - ================================================================================
+2026-12-03 22:21:53 - INFO - 
+开始获取老澳开奖结果...
+2026-12-03 22:21:53 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
+2026-12-03 22:21:53 - INFO - 老澳开奖结果：第336期：40 17 49 18 44 02 特码 10
+2026-12-03 22:21:53 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
+2026-12-03 22:21:53 - INFO - ✅ 已更新老澳下一期开奖时间信息
+2026-12-03 22:21:56 - INFO - ================================================================================
+2026-12-03 22:21:56 - INFO - 
+开始获取快乐8开奖结果...
+2026-12-03 22:21:56 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
+2026-12-03 22:21:56 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-03 22:21:56 - ERROR - ❌ 获取快乐8数据失败
+2026-12-03 22:21:56 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
+2026-12-03 22:21:56 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
+2026-12-03 22:21:56 - INFO - 
+✅ time.txt 读取成功
+2026-12-03 22:21:56 - INFO - === time.txt 内容 ===
+2026-12-03 22:21:56 - INFO - 港彩第128期：12月04日 21点32分
+新澳第338期：12月04日 21点32分
+老澳第337期：12月03日 22点32分
+2026-12-03 22:21:56 - INFO - === time.txt 内容结束 ===
+
+================= 日志内容结束 =================
+2026-12-03 23:30:13 - INFO - ================================================================================
+2026-12-03 23:30:13 - INFO - 开始获取彩票开奖结果...
+2026-12-03 23:30:13 - INFO - ================================================================================
+2026-12-03 23:30:13 - INFO - 
+开始获取港彩开奖结果...
+2026-12-03 23:30:13 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
+2026-12-03 23:30:13 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
+2026-12-03 23:30:13 - INFO - 马会官网港彩第127期：1,2,3,6,10,17,46
+2026-12-03 23:30:13 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
+2026-12-03 23:30:38 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/2026: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x767dbe876350>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
+2026-12-03 23:30:38 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/
+2026-12-03 23:31:03 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x767dbe876210>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
+2026-12-03 23:31:03 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
+2026-12-03 23:31:03 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
+2026-12-03 23:31:03 - INFO - 港彩开奖结果：第127期：06 01 03 17 02 10 特码 46
+2026-12-03 23:31:03 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
+2026-12-03 23:31:03 - INFO - ✅ 已更新港彩下一期开奖时间信息
+2026-12-03 23:31:05 - INFO - ================================================================================
+2026-12-03 23:31:05 - INFO - 
+开始获取新澳开奖结果...
+2026-12-03 23:31:05 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
+2026-12-03 23:31:05 - INFO - 新澳开奖结果：第337期：48 03 26 33 25 11 特码 02
+2026-12-03 23:31:05 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
+2026-12-03 23:31:05 - INFO - ✅ 已更新新澳下一期开奖时间信息
+2026-12-03 23:31:08 - INFO - ================================================================================
+2026-12-03 23:31:08 - INFO - 
+开始获取老澳开奖结果...
+2026-12-03 23:31:08 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
+2026-12-03 23:31:08 - INFO - 老澳开奖结果：第337期：38 14 10 43 22 29 特码 49
+2026-12-03 23:31:08 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
+2026-12-03 23:31:08 - INFO - ✅ 已更新老澳下一期开奖时间信息
+2026-12-03 23:31:10 - INFO - ================================================================================
+2026-12-03 23:31:10 - INFO - 
+开始获取快乐8开奖结果...
+2026-12-03 23:31:10 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
+2026-12-03 23:31:11 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-03 23:31:11 - ERROR - ❌ 获取快乐8数据失败
+2026-12-03 23:31:11 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
+2026-12-03 23:31:11 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
+2026-12-03 23:31:11 - INFO - 
+✅ time.txt 读取成功
+2026-12-03 23:31:11 - INFO - === time.txt 内容 ===
+2026-12-03 23:31:11 - INFO - 港彩第128期：12月04日 21点32分
+新澳第338期：12月04日 21点32分
+老澳第338期：12月04日 22点32分
+2026-12-03 23:31:11 - INFO - === time.txt 内容结束 ===
+
+================= 日志内容结束 =================
+2026-12-04 00:22:18 - INFO - ================================================================================
+2026-12-04 00:22:18 - INFO - 开始获取彩票开奖结果...
+2026-12-04 00:22:18 - INFO - ================================================================================
+2026-12-04 00:22:18 - INFO - 
+开始获取港彩开奖结果...
+2026-12-04 00:22:18 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
+2026-12-04 00:22:18 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
+2026-12-04 00:22:19 - INFO - 马会官网港彩第127期：1,2,3,6,10,17,46
+2026-12-04 00:22:19 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
+2026-12-04 00:22:44 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/2026: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x770c3da8e350>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
+2026-12-04 00:22:44 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/
+2026-12-04 00:23:09 - WARNING - lottery.hk 抓取失败 https://lottery.hk/liuhecai/jieguo/: HTTPSConnectionPool(host='lottery.hk', port=443): Max retries exceeded with url: /liuhecai/jieguo/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='lottery.hk', port=443) at 0x770c3da8e210>, 'Connection to lottery.hk timed out. (connect timeout=25)'))
+2026-12-04 00:23:09 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
+2026-12-04 00:23:09 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
+2026-12-04 00:23:09 - INFO - 港彩开奖结果：第127期：06 01 03 17 02 10 特码 46
+2026-12-04 00:23:09 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
+2026-12-04 00:23:09 - INFO - ✅ 已更新港彩下一期开奖时间信息
+2026-12-04 00:23:11 - INFO - ================================================================================
+2026-12-04 00:23:11 - INFO - 
+开始获取新澳开奖结果...
+2026-12-04 00:23:11 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
+2026-12-04 00:23:11 - INFO - 新澳开奖结果：第337期：48 03 26 33 25 11 特码 02
+2026-12-04 00:23:11 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
+2026-12-04 00:23:11 - INFO - ✅ 已更新新澳下一期开奖时间信息
+2026-12-04 00:23:12 - INFO - ================================================================================
+2026-12-04 00:23:12 - INFO - 
+开始获取老澳开奖结果...
+2026-12-04 00:23:12 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
+2026-12-04 00:23:12 - INFO - 老澳开奖结果：第337期：38 14 10 43 22 29 特码 49
+2026-12-04 00:23:12 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
+2026-12-04 00:23:12 - INFO - ✅ 已更新老澳下一期开奖时间信息
+2026-12-04 00:23:15 - INFO - ================================================================================
+2026-12-04 00:23:15 - INFO - 
+开始获取快乐8开奖结果...
+2026-12-04 00:23:15 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
+2026-12-04 00:23:15 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-04 00:23:15 - ERROR - ❌ 获取快乐8数据失败
+2026-12-04 00:23:15 - WARNING - lottery.hk 无数据，跳过 hkyxh.txt 校正
+2026-12-04 00:23:15 - WARNING - lottery.hk 无数据，跳过 hkrc.txt 校正
+2026-12-04 00:23:15 - INFO - 
+✅ time.txt 读取成功
+2026-12-04 00:23:15 - INFO - === time.txt 内容 ===
+2026-12-04 00:23:15 - INFO - 港彩第128期：12月04日 21点32分
+新澳第338期：12月04日 21点32分
+老澳第338期：12月04日 22点32分
+2026-12-04 00:23:15 - INFO - === time.txt 内容结束 ===
+
+================= 日志内容结束 =================
+2026-12-04 05:31:03 - INFO - ================================================================================
+2026-12-04 05:31:03 - INFO - 开始获取彩票开奖结果...
+2026-12-04 05:31:03 - INFO - ================================================================================
+2026-12-04 05:31:03 - INFO - 
+开始获取港彩开奖结果...
+2026-12-04 05:31:03 - INFO - 尝试从主API获取港彩数据: https://macaumarksix.com/api/hkjc.com
+2026-12-04 05:31:03 - INFO - 尝试从香港马会官网获取港彩开奖号码: https://info.cld.hkjc.com/graphql/base/
+2026-12-04 05:31:03 - INFO - 马会官网港彩第127期：1,2,3,6,10,17,46
+2026-12-04 05:31:03 - INFO - 抓取 lottery.hk 开奖结果: https://lottery.hk/liuhecai/jieguo/2026
+2026-12-04 05:31:03 - INFO - lottery.hk 解析到 127 条 2026 年开奖记录
+2026-12-04 05:31:03 - INFO - hkrc 使用 lottery.hk 日期: 12.03 第127期
+2026-12-04 05:31:03 - INFO - hkrc.txt 与 lottery.hk 开奖日一致，无需改写
+2026-12-04 05:31:03 - INFO - hkyxh.txt 与 lottery.hk 一致，无需改写
+2026-12-04 05:31:03 - INFO - 港彩开奖结果：第127期：06 01 03 17 02 10 特码 46
+2026-12-04 05:31:03 - INFO - ✅ 已保存港彩开奖结果到 hk.txt
+2026-12-04 05:31:03 - INFO - ✅ 已更新港彩下一期开奖时间信息
+2026-12-04 05:31:05 - INFO - ================================================================================
+2026-12-04 05:31:05 - INFO - 
+开始获取新澳开奖结果...
+2026-12-04 05:31:05 - INFO - 尝试从主API获取新澳数据: https://macaumarksix.com/api/macaujc2.com
+2026-12-04 05:31:05 - INFO - 新澳开奖结果：第337期：48 03 26 33 25 11 特码 02
+2026-12-04 05:31:05 - INFO - ✅ 已保存新澳开奖结果到 xam.txt
+2026-12-04 05:31:05 - INFO - ✅ 已更新新澳下一期开奖时间信息
+2026-12-04 05:31:07 - INFO - ================================================================================
+2026-12-04 05:31:07 - INFO - 
+开始获取老澳开奖结果...
+2026-12-04 05:31:07 - INFO - 尝试从主API获取老澳数据: https://macaumarksix.com/api/live
+2026-12-04 05:31:07 - INFO - 老澳开奖结果：第337期：38 14 10 43 22 29 特码 49
+2026-12-04 05:31:07 - INFO - ✅ 已保存老澳开奖结果到 lam.txt
+2026-12-04 05:31:07 - INFO - ✅ 已更新老澳下一期开奖时间信息
+2026-12-04 05:31:09 - INFO - ================================================================================
+2026-12-04 05:31:09 - INFO - 
+开始获取快乐8开奖结果...
+2026-12-04 05:31:09 - INFO - 尝试从主API获取快乐8数据: https://49xr.cc/data/xjp.js
+2026-12-04 05:31:09 - ERROR - 获取API数据出错: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-04 05:31:09 - ERROR - ❌ 获取快乐8数据失败
+2026-12-04 05:31:09 - INFO - hkyxh.txt 与 lottery.hk 一致，无需改写
+2026-12-04 05:31:09 - INFO - hkrc.txt 与 lottery.hk 开奖日一致，无需改写
+2026-12-04 05:31:09 - INFO - 
+✅ time.txt 读取成功
+2026-12-04 05:31:09 - INFO - === time.txt 内容 ===
+2026-12-04 05:31:09 - INFO - 港彩第128期：12月04日 21点32分
+新澳第338期：12月04日 21点32分
+老澳第338期：12月04日 22点32分
+2026-12-04 05:31:09 - INFO - === time.txt 内容结束 ===
 
 ================= 日志内容结束 =================
