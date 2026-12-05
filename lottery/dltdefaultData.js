@@ -146,6 +146,7 @@ const dltdefaultData = {
     { period: "135", numbers: [1, 8, 20, 24, 33, 3, 4] },
     { period: "136", numbers: [1, 12, 24, 28, 32, 1, 8] },
     { period: "137", numbers: [1, 6, 10, 17, 26, 2, 5] },
-    { period: "138", numbers: [5, 6, 8, 17, 19, 6, 8] }
+    { period: "138", numbers: [5, 6, 8, 17, 19, 6, 8] },
+    { period: "139", numbers: [3, 13, 17, 29, 32, 4, 5] }
   ]
 };
