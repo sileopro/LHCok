@@ -1,5 +1,5 @@
 {
-  "version": 32,
+  "version": 33,
   "proxy": "https://api.allorigins.win/raw?url=",
   "proxyFallbacks": [
     {
@@ -11,7 +11,7 @@
       "encode": true
     }
   ],
-  "_readme": "v32：新澳增加 macaujc 资料站备用 new.flv/new.m3u8（官方 mosixmark 失败时切换）；老澳仍禁用 new.*，继续用 macaujc2230。v31：新澳开奖直播主源改为 play8398.lianwin88.com/live/mosixmark.flv；废弃 zdwafis/qzrex/ljhwu（DNS 已失效）。运行时仍以 liveapi list/v2 为准跟 CDN。v30：主界面 iframe（港彩/新澳）与 zuikuaikj 共用 iframeZuikuaikj——港彩取列表首个 hkbm.html，新澳取首个 ambm.html；已移除独立 iframeMain，改地址只改 iframeZuikuaikj 即可。v29：新增 drawingWindows（开奖显示时间统一配置：主界面刷新窗/大特码提醒/iframe/debug±range/kaijiang±rangeKaijiang）；本机可在 AI助手→开奖显示时间 覆盖。v28：港彩实时开奖改与 iframe(hkbm.html→/kj/caiji/hkkj.js) 同采集链——liveDrawPoll/debugWindow/kaijiangApi 港彩主源改为 154.81.36.8:5935/kj/caiji/hkkj.js（及同机镜像优先），macaumarksix/hkjc 降为整期兜底；autoUpdateApi 港彩仍以 hkjc 为主（完整历史入库）。仅改港彩，新澳/老澳/台彩不动。v27：港彩主源改回 open.macaumarksix.com/api/hkjc.com；v26 的 hkkj.js 曾降为备用。v26：港彩主源改为 hkkj.js。v25：老澳主源改为 open.macaumarksix.com/api/live。v24：港彩主源改为 open.macaumarksix.com/api/hkjc.com。v23：直播开奖房改为自动抓取——远程勿再写死 liveId/seedLiveIds。请上传本文件到 GitHub 覆盖旧版。含 iframe/开奖 API/直播、lotteryCalendar、defaultDataRemote、dayConflictFeeds、proxyFallbacks、liveStream。nextDrawApis 为顶层键。",
+  "_readme": "v33：对齐官方 APK domain_ips v175 + GitHub domain.json；liveapi 入口自动拉 domainIpsUrls；新澳默认 CDN 改 bdxxgg（废弃 lianwin88/scnlyl）；开奖流仍以 list/v2 pullUrls 为准自动跟 CDN。v32：新澳增加 macaujc 资料站备用 new.flv/new.m3u8。请上传本文件到 GitHub 覆盖旧版。",
   "lotteryCalendar": "https://sileopro.github.io/LHCok/lottery.txt",
   "defaultDataRemote": {
     "hk": "https://sileopro.github.io/LHCok/defaultData/hk.txt",
@@ -26,6 +26,11 @@
     "hkwlyxh": "https://sileopro.github.io/LHCok/hkwlyxh.txt"
   },
   "drawingWindows": {
+    "enabled": {
+      "lotteries": true,
+      "iframe": true,
+      "bigSpecialHint": false
+    },
     "mainUpdate": [
       { "hour": 21, "minuteStart": 30, "minuteEnd": 42 },
       { "hour": 22, "minuteStart": 29, "minuteEnd": 35 }
@@ -626,13 +631,13 @@
     "presets": {
       "m3u8": {
         "label": "M3U8",
-        "url": "https://play8398.lianwin88.com/live/mosixmark.flv",
+        "url": "https://play9289.bdxxgg.com/live/mosixmark.flv",
         "backupUrl": "https://live-macaujc.com/live/livestream/new.flv",
         "color": "#4169E1"
       },
       "flv": {
         "label": "FLV",
-        "url": "https://play8398.lianwin88.com/live/mosixmark.flv",
+        "url": "https://play9289.bdxxgg.com/live/mosixmark.flv",
         "backupUrl": "https://live-macaujc.com/live/livestream/new.flv",
         "color": "#FF6347"
       }
@@ -643,13 +648,13 @@
         "presets": {
           "m3u8": {
             "label": "M3U8",
-            "url": "https://play8398.lianwin88.com/live/mosixmark.flv",
+            "url": "https://play9289.bdxxgg.com/live/mosixmark.flv",
             "backupUrl": "https://live-macaujc.com/live/livestream/new.flv",
             "color": "#4169E1"
           },
           "flv": {
             "label": "FLV",
-            "url": "https://play8398.lianwin88.com/live/mosixmark.flv",
+            "url": "https://play9289.bdxxgg.com/live/mosixmark.flv",
             "backupUrl": "https://live-macaujc.com/live/livestream/new.flv",
             "color": "#FF6347"
           }
@@ -660,13 +665,13 @@
         "presets": {
           "m3u8": {
             "label": "M3U8",
-            "url": "https://250915hkbl.scnlyl.com/live/66111hk.flv",
+            "url": "https://260327bl.ubxmg.com/live/66111hk.flv",
             "backupUrl": "https://260327bl.ubxmg.com/live/66111hk.flv",
             "color": "#4169E1"
           },
           "flv": {
             "label": "FLV",
-            "url": "https://250915hkbl.scnlyl.com/live/66111hk.flv",
+            "url": "https://260327bl.ubxmg.com/live/66111hk.flv",
             "backupUrl": "https://260327bl.ubxmg.com/live/66111hk.flv",
             "color": "#FF6347"
           }
@@ -690,13 +695,25 @@
     },
     "liveStreamApi": {
       "enabled": true,
-      "baseUrl": "https://liveapi.acloud6.com/sd/livestream/v2/",
+      "baseUrl": "https://liveapi.lecheng.cedh1.com/sd/livestream/v2/",
       "baseUrls": [
-        "https://liveapi.acloud6.com/sd/livestream/v2/",
+        "https://liveapi.lecheng.cedh1.com/sd/livestream/v2/",
+        "https://liveapi.lalo.lrws8.com/sd/livestream/v2/",
+        "https://liveapi.pvpq4.com/sd/livestream/v2/",
+        "https://liveapi.xn--bj0br0t7b.run/sd/livestream/v2/",
+        "https://liveapi.kaite888.com/sd/livestream/v2/",
+        "https://liveapi.66111c7.com/sd/livestream/v2/",
+        "https://liveapi.66111i.com/sd/livestream/v2/",
         "https://liveapi.ydhngj.com/sd/livestream/v2/",
-        "https://liveapi.xn--2dcpg0ad9bb9a2a5dwfyce.xn--gecrj9c/sd/livestream/v2/",
+        "https://liveapi.acloud6.com/sd/livestream/v2/",
+        "https://liveapi.fxm2h.com/sd/livestream/v2/",
+        "https://liveapi.xn--n8jaep2emm.life/sd/livestream/v2/",
         "https://liveapi.66111q5.com/sd/livestream/v2/"
       ],
+      "domainIpsUrls": [
+        "https://raw.githubusercontent.com/kindred13/live/main/domain.json"
+      ],
+      "domainIpsCacheMs": 3600000,
       "regionTypes": {
         "nz": 1,
         "hk": 2
