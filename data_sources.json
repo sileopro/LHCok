@@ -11,7 +11,7 @@
       "encode": true
     }
   ],
-  "_readme": "v33：对齐官方 APK domain_ips v175（baseUrls 前 6 个 + domainIpsSeedVersion=175）；domainIpsUrls 含 GitHub/jsDelivr 明文 + 官方 CDN domainList2511pre；新澳默认 CDN 改 bdxxgg（废弃 lianwin88/scnlyl）；开奖流仍以 list/v2 pullUrls 为准自动跟 CDN。v32：新澳增加 macaujc 资料站备用 new.flv/new.m3u8。请上传本文件到 GitHub 覆盖旧版。",
+  "_readme": "v33: align APK domain_ips v175 (first 6 baseUrls + domainIpsSeedVersion=175); domainIpsUrls = GitHub/jsDelivr plaintext + official CDN domainList2511pre; NZ default CDN -> bdxxgg (drop lianwin88/scnlyl); lottery stream CDN still follows list/v2 pullUrls. v32: NZ macaujc backup new.flv/new.m3u8. Upload this file to GitHub to replace the old one.",
   "lotteryCalendar": "https://sileopro.github.io/LHCok/lottery.txt",
   "defaultDataRemote": {
     "hk": "https://sileopro.github.io/LHCok/defaultData/hk.txt",
