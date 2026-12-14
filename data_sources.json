@@ -11,7 +11,7 @@
       "encode": true
     }
   ],
-  "_readme": "v33：对齐官方 APK domain_ips v175 + GitHub domain.json；liveapi 入口自动拉 domainIpsUrls；新澳默认 CDN 改 bdxxgg（废弃 lianwin88/scnlyl）；开奖流仍以 list/v2 pullUrls 为准自动跟 CDN。v32：新澳增加 macaujc 资料站备用 new.flv/new.m3u8。请上传本文件到 GitHub 覆盖旧版。",
+  "_readme": "v33：对齐官方 APK domain_ips v175（baseUrls 前 6 个 + domainIpsSeedVersion=175）；domainIpsUrls 含 GitHub/jsDelivr 明文 + 官方 CDN domainList2511pre；新澳默认 CDN 改 bdxxgg（废弃 lianwin88/scnlyl）；开奖流仍以 list/v2 pullUrls 为准自动跟 CDN。v32：新澳增加 macaujc 资料站备用 new.flv/new.m3u8。请上传本文件到 GitHub 覆盖旧版。",
   "lotteryCalendar": "https://sileopro.github.io/LHCok/lottery.txt",
   "defaultDataRemote": {
     "hk": "https://sileopro.github.io/LHCok/defaultData/hk.txt",
@@ -696,22 +696,40 @@
     "liveStreamApi": {
       "enabled": true,
       "baseUrl": "https://liveapi.lecheng.cedh1.com/sd/livestream/v2/",
+      "domainIpsSeedVersion": 175,
+      "domainIpsSeedHosts": [
+        "liveapi.lecheng.cedh1.com",
+        "liveapi.lalo.lrws8.com",
+        "liveapi.fxm2h.com",
+        "liveapi.pvpq4.com",
+        "liveapi.xn--n8jaep2emm.life",
+        "liveapi.xn--bj0br0t7b.run"
+      ],
       "baseUrls": [
         "https://liveapi.lecheng.cedh1.com/sd/livestream/v2/",
         "https://liveapi.lalo.lrws8.com/sd/livestream/v2/",
+        "https://liveapi.fxm2h.com/sd/livestream/v2/",
         "https://liveapi.pvpq4.com/sd/livestream/v2/",
+        "https://liveapi.xn--n8jaep2emm.life/sd/livestream/v2/",
         "https://liveapi.xn--bj0br0t7b.run/sd/livestream/v2/",
         "https://liveapi.kaite888.com/sd/livestream/v2/",
         "https://liveapi.66111c7.com/sd/livestream/v2/",
         "https://liveapi.66111i.com/sd/livestream/v2/",
         "https://liveapi.ydhngj.com/sd/livestream/v2/",
         "https://liveapi.acloud6.com/sd/livestream/v2/",
-        "https://liveapi.fxm2h.com/sd/livestream/v2/",
-        "https://liveapi.xn--n8jaep2emm.life/sd/livestream/v2/",
         "https://liveapi.66111q5.com/sd/livestream/v2/"
       ],
       "domainIpsUrls": [
-        "https://raw.githubusercontent.com/kindred13/live/main/domain.json"
+        "https://raw.githubusercontent.com/kindred13/live/main/domain.json",
+        "https://cdn.jsdelivr.net/gh/kindred13/live@main/domain.json",
+        "https://rthf.acloud6.com/static/domainList2511pre.json",
+        "https://yunshang.lrws8.com/static/domainList2511pre.json",
+        "https://dada.jcxtax.com/static/domainList2511pre.json",
+        "https://download.fzhlds.com/static/domainList2511pre.json",
+        "https://download.hourijiao.com/static/domainList2511pre.json",
+        "https://guog.jljwfd.com/static/domainList2511pre.json",
+        "https://jubing.jcxtax.com/static/domainList2511pre.json",
+        "https://zjvvv.jcxtax.com/static/domainList2511pre.json"
       ],
       "domainIpsCacheMs": 3600000,
       "regionTypes": {
