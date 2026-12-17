@@ -44,37 +44,37 @@
       { "hour": 22, "minuteStart": 29, "minuteEnd": 35 }
     ],
     "lotteries": {
-      "hk": { "hour": 21, "minute": 32, "range": 6, "rangeKaijiang": 8 },
-      "nz": { "hour": 21, "minute": 33, "range": 5, "rangeKaijiang": 8 },
-      "au": { "hour": 22, "minute": 31, "range": 5, "rangeKaijiang": 8 },
-      "tw": { "hour": 21, "minute": 35, "range": 3, "rangeKaijiang": 8 }
+      "hk": { "hour": 21, "minute": 32, "range": 3, "rangeKaijiang": 5 },
+      "nz": { "hour": 21, "minute": 33, "range": 3, "rangeKaijiang": 5 },
+      "au": { "hour": 22, "minute": 31, "range": 3, "rangeKaijiang": 5 },
+      "tw": { "hour": 21, "minute": 35, "range": 3, "rangeKaijiang": 5 }
     }
   },
   "githubHistory": {
     "hk": [
       "https://sileopro.github.io/LHCok/hk.txt",
-      "https://xgam49.dpdns.org/hk.txt",
+      "https://xingaom498.dpdns.org/hk.txt",
       "https://cdn.jsdelivr.net/gh/sileopro/LHCok/hk.txt",
       "https://fastly.jsdelivr.net/gh/sileopro/LHCok/hk.txt",
       "https://gcore.jsdelivr.net/gh/sileopro/LHCok/hk.txt"
     ],
     "nz": [
       "https://sileopro.github.io/LHCok/xam.txt",
-      "https://xgam49.dpdns.org/xam.txt",
+      "https://xingaom498.dpdns.org/xam.txt",
       "https://cdn.jsdelivr.net/gh/sileopro/LHCok/xam.txt",
       "https://fastly.jsdelivr.net/gh/sileopro/LHCok/xam.txt",
       "https://gcore.jsdelivr.net/gh/sileopro/LHCok/xam.txt"
     ],
     "au": [
       "https://sileopro.github.io/LHCok/lam.txt",
-      "https://xgam49.dpdns.org/lam.txt",
+      "https://xingaom498.dpdns.org/lam.txt",
       "https://cdn.jsdelivr.net/gh/sileopro/LHCok/lam.txt",
       "https://fastly.jsdelivr.net/gh/sileopro/LHCok/lam.txt",
       "https://gcore.jsdelivr.net/gh/sileopro/LHCok/lam.txt"
     ],
     "tw": [
       "https://sileopro.github.io/LHCok/tc.txt",
-      "https://xgam49.dpdns.org/tc.txt",
+      "https://xingaom498.dpdns.org/tc.txt",
       "https://cdn.jsdelivr.net/gh/sileopro/LHCok/tc.txt",
       "https://fastly.jsdelivr.net/gh/sileopro/LHCok/tc.txt",
       "https://gcore.jsdelivr.net/gh/sileopro/LHCok/tc.txt"
@@ -406,7 +406,7 @@
       "https://001033.com/kj/js/xgjs.asp",
       "https://api.493210.com/bmxg.js",
       "https://sileopro.github.io/LHCok/hkkj.json",
-      "https://xgam49.dpdns.org/hkkj.json",
+      "https://xingaom498.dpdns.org/hkkj.json",
       "https://open.macaumarksix.com/api/hkjc.com",
       "https://macaumarksix.com/api/hkjc.com"
     ],
@@ -431,7 +431,7 @@
       "https://api.493210.com/bmam.js",
       "https://mnashd213asdhgask.amsndgbaidu.com/asmdasda/amksj.json",
       "https://sileopro.github.io/LHCok/xamkj.json",
-      "https://xgam49.dpdns.org/xamkj.json",
+      "https://xingaom498.dpdns.org/xamkj.json",
       "https://macaumarksix.com/api/live2",
       "https://open.macaumarksix.com/api/live2",
       "https://macaumarksix.com/api/macaujc2.com"
@@ -442,7 +442,7 @@
       "https://macaumarksix.com/api/macaujc.com",
       "https://www.hkj.rip/lamsj.aspx",
       "https://sileopro.github.io/LHCok/lamkj.json",
-      "https://xgam49.dpdns.org/lamkj.json"
+      "https://xingaom498.dpdns.org/lamkj.json"
     ],
     "tw": [
       "https://49xr.cc/data/hk.js"
@@ -472,7 +472,7 @@
         "https://001033.com/kj/js/xgjs.asp",
         "https://api.493210.com/bmxg.js",
         "https://sileopro.github.io/LHCok/hkkj.json",
-        "https://xgam49.dpdns.org/hkkj.json",
+        "https://xingaom498.dpdns.org/hkkj.json",
         "https://open.macaumarksix.com/api/hkjc.com",
         "https://macaumarksix.com/api/hkjc.com"
       ]
@@ -502,7 +502,7 @@
         "https://001033.com/kj/js/amjs.asp",
         "https://api.493210.com/bmam.js",
         "https://sileopro.github.io/LHCok/xamkj.json",
-        "https://xgam49.dpdns.org/xamkj.json"
+        "https://xingaom498.dpdns.org/xamkj.json"
       ]
     },
     "au": {
@@ -512,7 +512,7 @@
         "https://macaumarksix.com/api/macaujc.com",
         "https://www.hkj.rip/lamsj.aspx",
         "https://sileopro.github.io/LHCok/lamkj.json",
-        "https://xgam49.dpdns.org/lamkj.json"
+        "https://xingaom498.dpdns.org/lamkj.json"
       ]
     },
     "tw": {
