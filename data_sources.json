@@ -41,7 +41,7 @@
     ],
     "iframe": [
       { "hour": 21, "minuteStart": 30, "minuteEnd": 35 },
-      { "hour": 22, "minuteStart": 29, "minuteEnd": 35 }
+      { "hour": 22, "minuteStart": 29, "minuteEnd": 32 }
     ],
     "lotteries": {
       "hk": { "hour": 21, "minute": 32, "range": 3, "rangeKaijiang": 3 },
