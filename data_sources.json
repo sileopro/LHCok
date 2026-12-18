@@ -32,12 +32,12 @@
       "bigSpecialHint": false
     },
     "mainUpdate": [
-      { "hour": 21, "minuteStart": 30, "minuteEnd": 42 },
-      { "hour": 22, "minuteStart": 29, "minuteEnd": 35 }
+      { "hour": 21, "minuteStart": 30, "minuteEnd": 35 },
+      { "hour": 22, "minuteStart": 29, "minuteEnd": 32 }
     ],
     "bigSpecialHint": [
-      { "hour": 21, "minuteStart": 30, "minuteEnd": 36 },
-      { "hour": 22, "minuteStart": 29, "minuteEnd": 35 }
+      { "hour": 21, "minuteStart": 30, "minuteEnd": 35 },
+      { "hour": 22, "minuteStart": 29, "minuteEnd": 32 }
     ],
     "iframe": [
       { "hour": 21, "minuteStart": 30, "minuteEnd": 35 },
