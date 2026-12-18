@@ -44,10 +44,10 @@
       { "hour": 22, "minuteStart": 29, "minuteEnd": 35 }
     ],
     "lotteries": {
-      "hk": { "hour": 21, "minute": 32, "range": 3, "rangeKaijiang": 5 },
-      "nz": { "hour": 21, "minute": 33, "range": 3, "rangeKaijiang": 5 },
-      "au": { "hour": 22, "minute": 31, "range": 3, "rangeKaijiang": 5 },
-      "tw": { "hour": 21, "minute": 35, "range": 3, "rangeKaijiang": 5 }
+      "hk": { "hour": 21, "minute": 32, "range": 3, "rangeKaijiang": 3 },
+      "nz": { "hour": 21, "minute": 32, "range": 3, "rangeKaijiang": 3 },
+      "au": { "hour": 22, "minute": 30, "range": 3, "rangeKaijiang": 3 },
+      "tw": { "hour": 21, "minute": 32, "range": 3, "rangeKaijiang": 3 }
     }
   },
   "githubHistory": {
