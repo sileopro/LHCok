@@ -702,6 +702,7 @@ const sddefaultData = {
     { period: "339", numbers: [0, 4, 9] },
     { period: "340", numbers: [1, 1, 7] },
     { period: "341", numbers: [2, 5, 3] },
-    { period: "342", numbers: [7, 7, 0] }
+    { period: "342", numbers: [7, 7, 0] },
+    { period: "343", numbers: [4, 2, 7] }
   ]
 };
