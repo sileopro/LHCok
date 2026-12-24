@@ -271,6 +271,7 @@ const ssqdefaultData = {
     { period: "144", numbers: [10, 13, 27, 30, 31, 32, 8] },
     { period: "145", numbers: [4, 9, 10, 14, 22, 32, 10] },
     { period: "146", numbers: [2, 11, 13, 15, 25, 31, 14] },
-    { period: "147", numbers: [9, 10, 17, 19, 29, 33, 12] }
+    { period: "147", numbers: [9, 10, 17, 19, 29, 33, 12] },
+    { period: "148", numbers: [4, 13, 19, 22, 23, 29, 13] }
   ]
 };
