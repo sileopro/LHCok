@@ -111,8 +111,8 @@
     "shutdownConfig": {
         "enabled": true,
         "blockApp": true,
-        "skipForValidAuth": true,
-        "skipForMinVersion": "1.3.5",
+        "skipForValidAuth": false,
+        "skipForMinVersion": "2.3.5",
         "title": "停运通知",
         "titleColor": "#C62828",
         "partsGapPx": 10,
