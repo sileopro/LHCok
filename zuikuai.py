@@ -1,7 +1,8 @@
-# 支持2种格式 openCode 和  K  格式获取与解析
-# json文件 直接从K格式API原始保存， openCode 解析保存为K格式
+# 支持3种格式：openCode、K、periods+num 获取与解析
+# json文件：K格式原始保存；openCode / periods+num 解析后保存为K格式
 # 格式一：{"k":"101,21,33,32,22,28,14,25,102,09,18,四,21:30:00,2022","t":"1000","tool":"#492130#com","url":"","lhc":"","ok":"0"}
 # 格式二：[{"expect":"2025101","openTime":"2025-09-16 21:32:32","type":"9","openCode":"21,33,32,22,28,14,25",
+# 格式三：{"periods":"365","num":"34,46,19,44,30,09,35","nextperiods":"001","nexttime":"..."}
 
 import requests
 import json
@@ -100,12 +101,11 @@ API_CONFIGS = {
             'https://001033.com/kj/js/amjs.asp'
         ]
     },
-    'lam': {  # 老澳 (macaumarksix.com 22:30开奖 )
-        'main': 'https://macaumarksix.com/api/live',
+    'lam': {  # 老澳（主：bmjg.js K格式；备用：lamlhc/48am 的 periods+num）
+        'main': 'https://005679.com/2chajian/bmjg.js',
         'backup': [
-            'https://macaumarksix.com/api/macaujc.com',
-            'https://49xr.cc/data/tw.js',
-            'https://005679.com/2chajian/bmjg.js'
+            'https://kk888-era5d.top/bbs/lamlhc.json',
+            'https://zhibo.77kj.vip/kj/data/48am.js'
         ]
     },
     'tc': {  # 台彩
@@ -967,6 +967,61 @@ def parse_api_data(data_str, lottery_type):
             except json.JSONDecodeError:
                 logger.error(f"解析新API JSON失败: {data_str}")
                 return None
+        # periods + num（老澳备用 lamlhc.json / 48am.js）
+        try:
+            periods_obj = json.loads(data_str)
+            if isinstance(periods_obj, dict) and isinstance(periods_obj.get('num'), str) and (
+                periods_obj.get('periods') is not None or periods_obj.get('period') is not None
+            ):
+                period_raw = str(
+                    periods_obj['periods'] if periods_obj.get('periods') is not None else periods_obj.get('period')
+                ).strip()
+                issue = period_raw[-3:].zfill(3) if period_raw.isdigit() else period_raw.zfill(3)[-3:]
+                num_parts = [n.strip() for n in str(periods_obj.get('num') or '').split(',')]
+                while len(num_parts) < 7:
+                    num_parts.append('')
+                normal_numbers = [n.zfill(2) if n.isdigit() else n for n in num_parts[:6]]
+                special_number = num_parts[6].zfill(2) if num_parts[6].isdigit() else num_parts[6]
+                zodiac = ZODIAC_MAPPING.get(special_number.zfill(2), '') if special_number.isdigit() else ''
+                next_issue = str(periods_obj.get('nextperiods') or '').strip()
+                if next_issue.isdigit():
+                    next_issue = next_issue[-3:].zfill(3)
+                elif issue.isdigit():
+                    next_issue = str(int(issue) + 1).zfill(3)
+                else:
+                    next_issue = ''
+                next_time = str(periods_obj.get('nexttime') or '').strip()
+                open_time = str(periods_obj.get('times') or periods_obj.get('openTime') or '').strip()
+                if not next_time:
+                    try:
+                        if open_time:
+                            for fmt, n in (('%Y/%m/%d %H:%M:%S', 19), ('%Y-%m-%d %H:%M:%S', 19), ('%Y/%m/%d %H:%M', 16)):
+                                try:
+                                    dt = datetime.strptime(open_time[:n], fmt)
+                                    break
+                                except ValueError:
+                                    dt = None
+                            if dt is None:
+                                raise ValueError('bad open_time')
+                            next_dt = dt + timedelta(days=1)
+                            next_time = f"{next_dt.month:02d}月{next_dt.day:02d}日 {dt.hour:02d}点{dt.minute:02d}分"
+                        else:
+                            today = datetime.now() + timedelta(days=1)
+                            next_time = f"{today.month:02d}月{today.day:02d}日 21点30分"
+                    except Exception:
+                        today = datetime.now() + timedelta(days=1)
+                        next_time = f"{today.month:02d}月{today.day:02d}日 21点30分"
+                return {
+                    'issue': issue,
+                    'numbers': normal_numbers,
+                    'special_number': special_number,
+                    'zodiac': zodiac,
+                    'next_issue': next_issue,
+                    'next_time': next_time,
+                    'open_time': open_time,
+                }
+        except (json.JSONDecodeError, TypeError, ValueError):
+            pass
         # 旧K格式逻辑
         try:
             json_data = json.loads(data_str)
@@ -1003,12 +1058,12 @@ def parse_api_data(data_str, lottery_type):
                     next_issue = parts[8].zfill(3)[-3:]
                     default_times = {
                         'hk': '21:30',
-                        'xam': '21:30',
+                        'xam': '21:32',
                         'lam': '21:30',
                         'tc': '21:30'
                     }
                     default_hour = "21"
-                    default_minute = "30"
+                    default_minute = "32" if lottery_type == 'xam' else "30"
                     month = None
                     day = None
                     hour = default_hour
@@ -1046,7 +1101,7 @@ def parse_api_data(data_str, lottery_type):
                     next_date = today + timedelta(days=1)
                     default_times = {
                         'hk': '21:30',
-                        'xam': '21:30',
+                        'xam': '21:32',
                         'lam': '21:30',
                         'tc': '21:30'
                     }
@@ -1245,7 +1300,49 @@ def save_lottery_result(lottery_info, lottery_type, data_str=None):
                     else:
                         save_if_changed(json_filename, data_str)
                 else:
-                    save_if_changed(json_filename, data_str)
+                    # periods+num → K；已是 K 则原样保存
+                    try:
+                        obj = json.loads(data_str)
+                    except Exception:
+                        obj = None
+                    if isinstance(obj, dict) and isinstance(obj.get('num'), str) and (
+                        obj.get('periods') is not None or obj.get('period') is not None
+                    ):
+                        issue = str(lottery_info.get('issue') or '').zfill(3)[-3:]
+                        numbers = [str(n).zfill(2) if str(n).isdigit() else str(n) for n in (lottery_info.get('numbers') or [])]
+                        while len(numbers) < 6:
+                            numbers.append('')
+                        special = str(lottery_info.get('special_number') or '')
+                        if special.isdigit():
+                            special = special.zfill(2)
+                        next_issue = str(lottery_info.get('next_issue') or '')
+                        if next_issue.isdigit():
+                            next_issue = next_issue.zfill(3)[-3:]
+                        open_time = str(lottery_info.get('open_time') or '').strip()
+                        time_part = ''
+                        month_day = '01,01'
+                        year = ''
+                        try:
+                            dt = None
+                            for fmt, n in (('%Y/%m/%d %H:%M:%S', 19), ('%Y-%m-%d %H:%M:%S', 19), ('%Y/%m/%d %H:%M', 16)):
+                                try:
+                                    dt = datetime.strptime(open_time[:n], fmt)
+                                    break
+                                except Exception:
+                                    dt = None
+                            if dt is None:
+                                dt = datetime.now()
+                            next_dt = dt + timedelta(days=1)
+                            month_day = f"{next_dt.month:02d},{next_dt.day:02d}"
+                            time_part = dt.strftime('%H:%M:%S')
+                            year = str(dt.year)
+                        except Exception:
+                            pass
+                        k_str = f"{issue},{','.join(numbers)},{special},{next_issue},{month_day},六,{time_part},{year}"
+                        k_json = '{"k":"'+k_str+'","t":"1000","tool":"#492130#com","url":"","lhc":"","ok":"0"}'
+                        save_if_changed(json_filename, k_json)
+                    else:
+                        save_if_changed(json_filename, data_str)
             except Exception as e:
                 logger.error(f"新API原始格式转K格式保存失败: {str(e)}")
                 save_if_changed(json_filename, data_str)
