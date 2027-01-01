@@ -33,20 +33,20 @@
     },
     "mainUpdate": [
       { "hour": 21, "minuteStart": 30, "minuteEnd": 35 },
-      { "hour": 22, "minuteStart": 29, "minuteEnd": 32 }
+      { "hour": 21, "minuteStart": 30, "minuteEnd": 33 }
     ],
     "bigSpecialHint": [
       { "hour": 21, "minuteStart": 30, "minuteEnd": 35 },
-      { "hour": 22, "minuteStart": 29, "minuteEnd": 32 }
+      { "hour": 21, "minuteStart": 30, "minuteEnd": 33 }
     ],
     "iframe": [
       { "hour": 21, "minuteStart": 30, "minuteEnd": 35 },
-      { "hour": 22, "minuteStart": 29, "minuteEnd": 32 }
+      { "hour": 21, "minuteStart": 30, "minuteEnd": 33 }
     ],
     "lotteries": {
       "hk": { "hour": 21, "minute": 32, "range": 3, "rangeKaijiang": 3 },
       "nz": { "hour": 21, "minute": 32, "range": 3, "rangeKaijiang": 3 },
-      "au": { "hour": 22, "minute": 30, "range": 3, "rangeKaijiang": 3 },
+      "au": { "hour": 21, "minute": 30, "range": 3, "rangeKaijiang": 3 },
       "tw": { "hour": 21, "minute": 32, "range": 3, "rangeKaijiang": 3 }
     }
   },
@@ -84,7 +84,7 @@
     "primary": {
       "hk": "https://mnashd213asdhgask.amsndgbaidu.com/asmdasda/xgkj.json",
       "nz": "https://mnashd213asdhgask.amsndgbaidu.com/asmdasda/amksj.json",
-      "au": "https://154.81.36.17:8335/kj/caiji/amkj.js",
+      "au": "https://005679.com/2chajian/bmjg.js",
       "tw": "https://154.81.36.17:8335/kj/caiji/amkj.js"
     },
     "backup": {
@@ -107,8 +107,8 @@
         "https://www.hkj.rip/xamsj.aspx"
       ],
       "au": [
-        "https://49xr.cc/data/tw.js",
-        "https://www.hkj.rip/lamsj.aspx"
+        "https://kk888-era5d.top/bbs/lamlhc.json",
+        "https://zhibo.77kj.vip/kj/data/48am.js"
       ],
       "tw": [
         "https://154.81.36.17:8335/kj/caiji/amkj.js",
@@ -348,26 +348,17 @@
     ],
     "au": [
       {
-        "url": "https://open.macaumarksix.com/api/live",
-        "mode": "cors"
-      },
-      {
-        "url": "https://macaumarksix.com/api/live",
-        "mode": "cors"
-      },
-      {
-        "url": "https://macaumarksix.com/api/macaujc.com",
-        "mode": "cors"
-      },
-      {
         "url": "https://005679.com/2chajian/bmjg.js",
-        "mode": "no-cors",
+        "mode": "cors",
         "parser": "hkjRip"
       },
       {
-        "url": "https://49xr.cc/data/tw.js",
-        "mode": "no-cors",
-        "parser": "hkjRip"
+        "url": "https://kk888-era5d.top/bbs/lamlhc.json",
+        "mode": "cors"
+      },
+      {
+        "url": "https://zhibo.77kj.vip/kj/data/48am.js",
+        "mode": "cors"
       }
     ],
     "tw": [
@@ -437,10 +428,9 @@
       "https://macaumarksix.com/api/macaujc2.com"
     ],
     "au": [
-      "https://open.macaumarksix.com/api/live",
-      "https://macaumarksix.com/api/live",
-      "https://macaumarksix.com/api/macaujc.com",
-      "https://www.hkj.rip/lamsj.aspx",
+      "https://005679.com/2chajian/bmjg.js",
+      "https://kk888-era5d.top/bbs/lamlhc.json",
+      "https://zhibo.77kj.vip/kj/data/48am.js",
       "https://sileopro.github.io/LHCok/lamkj.json",
       "https://xingaom498.dpdns.org/lamkj.json"
     ],
@@ -506,11 +496,10 @@
       ]
     },
     "au": {
-      "main": "https://open.macaumarksix.com/api/live",
+      "main": "https://005679.com/2chajian/bmjg.js",
       "backups": [
-        "https://macaumarksix.com/api/live",
-        "https://macaumarksix.com/api/macaujc.com",
-        "https://www.hkj.rip/lamsj.aspx",
+        "https://kk888-era5d.top/bbs/lamlhc.json",
+        "https://zhibo.77kj.vip/kj/data/48am.js",
         "https://sileopro.github.io/LHCok/lamkj.json",
         "https://xingaom498.dpdns.org/lamkj.json"
       ]
@@ -536,9 +525,9 @@
       "https://154.198.233.78:6777/kj/caiji/amkj.js"
     ],
     "au": [
-      "https://154.81.36.17:8335/kj/caiji/amkj.js",
-      "https://156.225.94.25:7395/kj/caiji/amkj.js",
-      "https://154.198.233.78:6777/kj/caiji/amkj.js"
+      "https://005679.com/2chajian/bmjg.js",
+      "https://kk888-era5d.top/bbs/lamlhc.json",
+      "https://zhibo.77kj.vip/kj/data/48am.js"
     ],
     "tw": [
       "https://154.81.36.17:8335/kj/caiji/amkj.js",
@@ -602,11 +591,10 @@
       ]
     },
     "au": {
-      "api": "https://open.macaumarksix.com/api/live",
+      "api": "https://005679.com/2chajian/bmjg.js",
       "backupApis": [
-        "https://macaumarksix.com/api/live",
-        "https://macaumarksix.com/api/macaujc.com",
-        "https://www.hkj.rip/lamsj.aspx"
+        "https://kk888-era5d.top/bbs/lamlhc.json",
+        "https://zhibo.77kj.vip/kj/data/48am.js"
       ]
     },
     "tw": {
