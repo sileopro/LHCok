@@ -101,11 +101,11 @@ API_CONFIGS = {
             'https://001033.com/kj/js/amjs.asp'
         ]
     },
-    'lam': {  # 老澳（主：bmjg.js K格式；备用：lamlhc/48am 的 periods+num）
-        'main': 'https://005679.com/2chajian/bmjg.js',
+    'lam': {  # 老澳（主：48am periods+num；备用：bmjg K / lamlhc）
+        'main': 'https://zhibo.77kj.vip/kj/data/48am.js',
         'backup': [
-            'https://kk888-era5d.top/bbs/lamlhc.json',
-            'https://zhibo.77kj.vip/kj/data/48am.js'
+            'https://005679.com/2chajian/bmjg.js',
+            'https://kk888-era5d.top/bbs/lamlhc.json'
         ]
     },
     'tc': {  # 台彩
